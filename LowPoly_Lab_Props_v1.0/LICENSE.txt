@@ -1,0 +1,17 @@
+COMMERCIAL GAME & APP ASSET LICENSE (v1.0)
+==========================================
+
+Thank you for purchasing this Low-Poly 3D Asset Pack!
+
+YOU ARE ALLOWED TO:
+- Use these 3D models in unlimited personal and commercial projects
+  (video games, mobile apps, VR/AR, animations, renders, YouTube, simulations).
+- Modify, recolor, decimate, kitbash, or combine the models in Blender or any 3D software.
+- Ship compiled games/apps containing these assets across PC, console, web, and mobile.
+- Attribution is appreciated ("3D Props by Feer") but NOT required.
+
+YOU ARE NOT ALLOWED TO:
+- Resell, redistribute, or share the raw .glb / .blend files standalone or as part of
+  another 3D asset pack, template marketplace, or free download library.
+- Sell unmodified prints/assets as standalone stock 3D files or NFTs.
+- Use the raw pack files to train or redistribute generative 3D AI datasets.
